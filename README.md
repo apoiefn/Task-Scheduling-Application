@@ -82,36 +82,31 @@ My biggest challenge while building my application was the fact that I had no pr
 
 In the future, I would like to extend this application by:
 
-- 
-- Supporting additional image formats.
-- Improving the user interface.
-- Adding an undo and redo feature.
-
-*Instructions: Discuss possible future improvements, additional features, and opportunities to extend your application. These do not need to be implemented for your current submission.*
+- Adding a delete button, which deletes only the completed tasks and leaves the unfinished tasks.
+- Adding a verification when the reset button is clicked to ensure that the user actually wants to reset the tasks.
+- Adding colours and changing the font of the text.
+- If assignments have the same due date, they could be ordered by importance level (high -> low).
 
 ## Wins
 
-I am particularly proud of successfully connecting the brightness slider to the image preview. I enjoyed experimenting with image processing and was surprised by how a few Python functions could create an interactive application.
+I am particularly proud of successfully adding the calendar feature so that the user may visually choose its desired due date. I am also content that I made use of the checkbox and that I connected it with the change of font which crossed out the task when it was marked as completed. I enjoyed learning more about Tkinter and how to use it. While developing my application, I was surprised by how easy it was to implement the different Tkinter features. I was pleasantly surprise by the ease of placing each button at my desired spot. I thought that this project was going to be very difficult and time consuming, yet it was not as intense as I thought it was going to be. This project has helped me to grow as a programmer as I am now more comfortable with using different functions, as well as using functions within functions. If I were to do this again, I believe that I would be able to complete it faster and with more ease.
 
-Finding and fixing unexpected bugs also helped me become more confident in my programming and problem-solving abilities.
+## Acknowledgements
 
-*Instructions: Celebrate your achievements and reflect on your personal experience.*
+1. https://www.geeksforgeeks.org/python/python-grid-method-in-tkinter/
 
-- What are you most proud of achieving?
-- What did you particularly enjoy?
-- What surprised you during development?
-- Did you accomplish something you initially thought would be difficult?
-- How has this project helped you grow as a programmer?
+2. https://www.geeksforgeeks.org/python/progressbar-widget-in-tkinter-python/
 
-## About the Developer (Optional)
+3. https://www.geeksforgeeks.org/python/tkinter-cheat-sheet/
 
-**Your Name**
+4. https://www.geeksforgeeks.org/python/combobox-widget-in-tkinter-python/
 
-CISC-121 | Queen's University
+5. https://www.geeksforgeeks.org/python/python-tkinter-checkbutton-widget/
 
+6. https://www.youtube.com/watch?v=fEBzetetV94
 
-*Instructions: Replace the placeholders with your own information if you wish. Your photograph and personal profile links are entirely optional.*
+7. https://www.youtube.com/watch?v=8VoTtF-CxrM
 
-## Acknowledgements (If Applicable)
+8. https://www.youtube.com/watch?v=OKfra37r4D0
 
-*Provide appropriate credit to external resources, tutorials, libraries, assets, and tools used during the development of your application.*
+9. https://www.youtube.com/watch?v=0raITLFkZOU
